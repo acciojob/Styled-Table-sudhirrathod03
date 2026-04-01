@@ -1,1 +1,26 @@
 /* your code */
+.cricket-statics{
+	width:500px;
+	border-radius:10px;
+	border:1px solid black;
+	border-collapse:collapse;
+	overflow:hidden;
+}
+ th, td{
+	 padding:10px;
+	 text-align:center
+ }
+
+th{
+	background-color:lightblue
+}
+
+tr:nth-child(even){
+	background-color:grey;
+}
+
+
+tr:nth-child(odd){
+	background-color:white;
+
+}
